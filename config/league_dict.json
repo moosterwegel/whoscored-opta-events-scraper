@@ -1,0 +1,97 @@
+{
+  "EUR-Champions League": {
+    "WhoScored": "Europe - Champions League"
+  },
+  "EUR-Europa League": {
+    "WhoScored": "Europe - Europa League"
+  },
+  "ENG-Championship": {
+    "WhoScored": "England - Championship"
+  },
+  "ENG-League One": {
+    "WhoScored": "England - League One"
+  },
+  "ENG-League Two": {
+    "WhoScored": "England - League Two"
+  },
+  "ENG-FA Cup": {
+    "WhoScored": "England - FA Cup"
+  },
+  "ENG-League Cup": {
+    "WhoScored": "England - League Cup"
+  },
+  "USA-Major League Soccer": {
+    "WhoScored": "USA - Major League Soccer",
+    "season_start": "Feb",
+    "season_end": "Dec"
+  },
+  "NED-Eredivisie": {
+    "WhoScored": "Netherlands - Eredivisie"
+  },
+  "POR-Liga Portugal": {
+    "WhoScored": "Portugal - Liga Portugal"
+  },
+  "SCO-Premiership": {
+    "WhoScored": "Scotland - Premiership"
+  },
+  "BRA-Brasileirao": {
+    "WhoScored": "Brazil - Brasileirão",
+    "season_start": "Apr",
+    "season_end": "Dec"
+  },
+  "TUR-Super Lig": {
+    "WhoScored": "Turkey - Super Lig"
+  },
+  "RUS-Premier League": {
+    "WhoScored": "Russia - Premier League"
+  },
+  "BEL-Jupiler Pro League": {
+    "WhoScored": "Belgium - Jupiler Pro League"
+  },
+  "GER-2. Bundesliga": {
+    "WhoScored": "Germany - 2. Bundesliga"
+  },
+  "INT-World Cup Qualification UEFA": {
+    "WhoScored": "International - World Cup Qualification UEFA"
+  },
+  "INT-UEFA Nations League A": {
+    "WhoScored": "International - UEFA Nations League A"
+  },
+  "INT-UEFA Nations League B": {
+    "WhoScored": "International - UEFA Nations League B"
+  },
+  "INT-UEFA Nations League C": {
+    "WhoScored": "International - UEFA Nations League C"
+  },
+  "INT-UEFA Nations League D": {
+    "WhoScored": "International - UEFA Nations League D"
+  },
+  "INT-FIFA Club World Cup": {
+    "WhoScored": "International - FIFA Club World Cup",
+    "season_start": "Jan",
+    "season_end": "Dec"
+  },
+  "EUR-European Championship Qualification": {
+    "WhoScored": "Europe - European Championship Qualification"
+  },
+  "INT-Confederations Cup": {
+    "WhoScored": "International - Confederations Cup",
+    "season_start": "Jun",
+    "season_end": "Jul"
+  },
+  "ENG-Women's Super League": {
+    "WhoScored": "England - Women's Super League"
+  },
+  "INT-Women's World Cup": {
+    "WhoScored": "International - FIFA Women's World Cup",
+    "season_start": "Jul",
+    "season_end": "Aug",
+    "season_code": "single-year"
+  },
+  "INT-Women's EURO": {
+    "WhoScored": "International - UEFA Women's EURO",
+    "season_start": "Jul",
+    "season_end": "Aug",
+    "season_code": "single-year"
+  }
+}

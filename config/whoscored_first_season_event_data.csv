@@ -1,0 +1,35 @@
+league; first_season; interval; last_season
+ENG-Premier League; 2009/10; 1;
+ESP-La Liga; 2009/10; 1;
+ITA-Serie A; 2009/10; 1;
+GER-Bundesliga; 2009/10; 1;
+FRA-Ligue 1; 2009/10; 1;
+EUR-Champions League; 2009/10; 1;
+EUR-Europa League; 2012/13; 1;
+ENG-Championship; 2013/14; 1;
+ENG-League One; 2018/19; 1;
+ENG-League Two; 2018/19; 1;
+ENG-FA Cup; 2012/13; 1;
+USA-Major League Soccer; 2013; 1;
+NED-Eredivisie; 2013/14; 1;
+POR-Liga Portugal; 2016/17; 1;
+SCO-Premiership; 2020/21; 1;
+BRA-Brasileirao; 2013; 1;
+TUR-Super Lig; 2014/15; 1;
+ENG-League Cup; 2013/14; 1;
+RUS-Premier League; 2013/14; 1;
+BEL-Jupiler Pro League; 2020/21; 1;
+GER-2. Bundesliga; 2015/16; 1;
+INT-World Cup Qualification UEFA; 2012/13; 1;
+INT-UEFA Nations League A; 2018/19; 1;
+INT-UEFA Nations League B; 2018/19; 1;
+INT-UEFA Nations League C; 2018/19; 1;
+INT-UEFA Nations League D; 2018/19; 1;
+INT-FIFA Club World Cup; 2025; 1;
+INT-World Cup; 2006; 4;
+INT-European Championship; 2012; 4;
+EUR-European Championship Qualification; 2014/15; 1;
+INT-Confederations Cup; 2013; 4; 2017
+ENG-Women's Super League; 2022/23; 1;
+INT-Women's World Cup; 2023; 4;
+INT-Women's EURO; 2025; 4;

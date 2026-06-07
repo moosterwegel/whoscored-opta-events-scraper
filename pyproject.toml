@@ -1,0 +1,35 @@
+[project]
+name = "penalty-stats"
+version = "0.1.0"
+description = "Scraper for WhoScored/Opta match-event feeds, with parsers that build tidy penalty-kick datasets."
+readme = "README.md"
+requires-python = ">=3.14"
+license = { text = "Unlicense" }
+authors = [{ name = "Max Oosterwegel" }]
+keywords = ["football", "soccer", "opta", "whoscored", "scraper", "penalty", "event-data"]
+classifiers = [
+    "License :: OSI Approved :: The Unlicense (Unlicense)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Intended Audience :: Science/Research",
+]
+dependencies = [
+    "pyarrow>=23.0.1",
+    "requests>=2.32.3",
+    "ruff>=0.15.4",
+    "socceraction>=1.1.1",
+    "soccerdata>=1.8.8",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]

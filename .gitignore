@@ -1,0 +1,92 @@
+# =========================
+# Project Specific
+# =========================
+# Ignore the scraped data cache entirely. The directory structure and the
+# static metadata files (data/WhoScored/dictionary.csv, tiers.json, .gitkeep)
+# are force-added to git despite this rule.
+data/
+
+intermediate/
+/intermediate/
+/intermediate
+
+# Parser output. The empty results/parsed-data/ structure is kept via a
+# force-added .gitkeep; the generated Parquet/CSV datasets are not committed.
+results/
+
+# selenium
+downloaded_files/
+
+# soccerdata runtime logs
+logs/
+
+# =========================
+# Python & uv
+# =========================
+# Virtual Environments (uv defaults to creating a .venv folder)
+.venv/
+venv/
+env/
+
+penalty_stats.egg-info/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches & Testing (Ruff, Pytest, Mypy)
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Distribution / Packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebooks (highly likely in Python/R data projects)
+.ipynb_checkpoints/
+
+# NOTE: Do NOT ignore `uv.lock` or `pyproject.toml`. 
+# You want to commit those so your environment is reproducible!
+
+# =========================
+# R
+# =========================
+# R Session History and Data workspaces
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+*-Ex.R
+
+# RStudio user-specific settings
+.Rproj.user/
+
+# R package build logs/artifacts
+/*.tar.gz
+/*.Rcheck/
+
+# =========================
+# OS & Editor "Usual"
+# =========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDEs and Text Editors
+.vscode/
+.idea/
+*.swp
+*.swo
